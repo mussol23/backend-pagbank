@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: backend-pagbank-pulakatraca
+    env: node
+    plan: free
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: PAGBANK_API_KEY
+        sync: false
+      - key: PAGBANK_ENVIRONMENT
+        value: sandbox
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      - key: CORS_ORIGIN
+        value: https://pulakatraca.vercel.app
