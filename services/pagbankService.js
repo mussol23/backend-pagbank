@@ -1,7 +1,7 @@
 import fetch from 'node-fetch';
 
 class PagbankService {
-  constructor(apiKey, baseUrl = 'https://sandbox.api.pagseguro.com') {
+  constructor(apiKey, baseUrl = 'https://api.pagseguro.com') {
     this.apiKey = apiKey;
     this.baseUrl = baseUrl;
   }
